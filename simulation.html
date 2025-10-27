@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Queue Simulation</title>
+	<link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+	<main class="container">
+		<h1>Single-Server Queue Simulation</h1>
+
+		<div class="controls">
+			<label for="customers">Number of customers</label>
+			<input id="customers" type="number" min="1" value="5" />
+			<button id="run">Run Simulation</button>
+			<button id="download">Download CSV</button>
+		</div>
+
+		<section class="summary" id="summary"></section>
+
+		<div class="table-wrap">
+			<table id="results">
+				<thead>
+					<tr>
+						<th>Customer No</th>
+						<th>randAT</th>
+						<th>IAT</th>
+						<th>AT</th>
+						<th>randST</th>
+						<th>ST</th>
+						<th>TSB</th>
+						<th>WT</th>
+						<th>TSE</th>
+						<th>TSS</th>
+						<th>IOS</th>
+					</tr>
+				</thead>
+				<tbody></tbody>
+			</table>
+		</div>
+	</main>
+
+	<script src="logic.js"></script>
+</body>
+
+</html>
